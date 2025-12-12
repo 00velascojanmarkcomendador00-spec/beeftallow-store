@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premium Beef Tallow – Mobile Optimized</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-container">
+    <div class="logo">BeefTallowPH</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links">
+      <li><a href="#offer">Buy Now</a></li>
+      <li><a href="#benefits">Benefits</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+
+
+<header class="hero-header">
+  <h1>Premium Beef Tallow – Anti-Aging Secret</h1>
+  <p>Free Shipping on Orders ₱499 • Perfect for Oily & Sensitive Skin</p>
+</header>
+
+
+
+<section id="offer">
+  <h2 class="shop-title">Get Youthful, Radiant Skin Faster</h2>
+  <p class="shop-sub">Our natural beef tallow deeply nourishes and rejuvenates skin.</p>
+
+  <div class="shop-container">
+
+    <!-- Distributor Pack -->
+    <div class="product-card">
+      <img src="sample.jpg" class="product-img">
+      <h3>Distributor Pack – 10pcs</h3>
+      <p class="price">₱2099</p>
+
+      <button class="order-btn"
+        data-name="Distributor Pack – 10pcs"
+        data-price="2099">
+        Order Now
+      </button>
+        <button class="add-to-cart"
+        data-name="Buy 1 Take 1"
+        data-price="499">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- Buy 4 Get 1 Free -->
+    <div class="product-card">
+      <img src="sample.jpg" class="product-img">
+      <h3>Buy 4 Get 1 Free</h3>
+      <p class="price">₱1149</p>
+
+      <button class="order-btn"
+        data-name="Buy 4 Get 1 Free"
+        data-price="1149">
+        Order Now
+      </button>
+
+      <button class="add-to-cart"
+        data-name="Buy 4 Get 1 Free"
+        data-price="1149">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- 3pcs Bundle -->
+    <div class="product-card">
+      <img src="sample.jpg" class="product-img">
+      <h3>3pcs Bundle</h3>
+      <p class="price">₱749</p>
+
+      <button class="order-btn"
+        data-name="3pcs Bundle"
+        data-price="749">
+        Order Now
+      </button>
+
+        <button class="add-to-cart"
+        data-name="Buy 1 Take 1"
+        data-price="499">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- Buy 1 Take 1 -->
+    <div class="product-card">
+      <img src="sample.jpg" class="product-img">
+      <h3>Buy 1 Take 1</h3>
+      <p class="price">₱499</p>
+
+      <button class="order-btn"
+        data-name="Buy 1 Take 1"
+        data-price="499">
+        Order Now
+      </button>
+
+      <button class="add-to-cart"
+        data-name="Buy 1 Take 1"
+        data-price="499">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- Starter 1pc -->
+    <div class="product-card">
+      <img src="sample.jpg" class="product-img">
+      <h3>Starter 1pc</h3>
+      <p class="price">₱299</p>
+
+      <button class="order-btn"
+        data-name="Starter 1pc"
+        data-price="299">
+        Order Now
+      </button>
+
+        <button class="add-to-cart"
+        data-name="Buy 1 Take 1"
+        data-price="499">
+        Add to Cart
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="benefits">
+  <h2>Why People Love It</h2>
+  <p>Packed with natural nutrients your skin will love.</p>
+
+  <div class="benefits-grid">
+    <div><img src="hydrating-facial.jpg"><p>Deep Hydration</p></div>
+    <div><img src="anti.jpg"><p>Fades Wrinkles & Fine Lines</p></div>
+    <div><img src="100.jpeg"><p>100% Natural & Chemical-Free</p></div>
+    <div><img src="FAST.jpg"><p>Fast Delivery Nationwide</p></div>
+  </div>
+
+  <img src="healthy.jpg" class="benefits-large">
+</section>
+
+<section id="testimonials">
+  <h2>Customer Reviews</h2>
+
+  <div class="testimonial-grid">
+    <div class="testimonial">
+      <img src="User.png" class="user-img">
+      <strong>“Visible results in 2 weeks!”</strong>
+      <p>My skin feels tighter and smoother. Super worth it!</p>
+    </div>
+
+    <div class="testimonial">
+      <img src="User.png" class="user-img">
+      <strong>“Lines faded fast.”</strong>
+      <p>I look younger and glowing. Highly recommended.</p>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="User.png" class="user-img">
+      <strong>“Best moisturizer ever!”</strong>
+      <p>My acne reduced and my skin looks so fresh. Will buy again!</p>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="User.png" class="user-img">
+      <strong>“Glowing skin in 10 days!”</strong>
+      <p>My friends noticed the glow immediately. Super sulit!</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 BeefTallowPH — Fast Delivery • COD Available
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+document.querySelectorAll(".add-to-cart").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const product = {
+      name: btn.dataset.name,
+      price: btn.dataset.price
+    };
+    localStorage.setItem("cartProduct", JSON.stringify(product));
+    window.location.href = "order.html";
+  });
+});
+</script>
+
+<script>
+/* -------------------------
+   ORDER NOW BUTTON
+------------------------- */
+document.querySelectorAll(".order-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const product = {
+      name: btn.dataset.name,
+      price: btn.dataset.price
+    };
+    localStorage.setItem("cartProduct", JSON.stringify(product));
+    window.location.href = "order.html";
+  });
+});
+
+/* -------------------------
+   ADD TO CART BUTTON
+------------------------- */
+document.querySelectorAll(".add-to-cart").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const product = {
+      name: btn.dataset.name,
+      price: btn.dataset.price
+    };
+    localStorage.setItem("cartProduct", JSON.stringify(product));
+    window.location.href = "order.html";
+  });
+});
+</script>
+
+
+</body>
+</html>
